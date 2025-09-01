@@ -1,0 +1,12 @@
+fullname,phoneNumber,email,degree,faculty,department,matricNumber,graduationYear,honors,startDate,endDate
+John Michael Doe,+2348012340001,user1@example.com,BSc Computer Science,Faculty of Science,Computer Science,SLU/CSC/2018/001,2022,First Class Honours,2018-09-15T00:00:00.000Z,2022-07-30T00:00:00.000Z
+Jane Alice Smith,+2348012340002,user2@example.com,BSc Computer Science,Faculty of Science,Computer Science,SLU/CSC/2018/002,2022,First Class Honours,2018-09-15T00:00:00.000Z,2022-07-30T00:00:00.000Z
+Michael David Johnson,+2348012340003,user3@example.com,BSc Computer Science,Faculty of Science,Computer Science,SLU/CSC/2018/003,2022,First Class Honours,2018-09-15T00:00:00.000Z,2022-07-30T00:00:00.000Z
+Emily Rose Brown,+2348012340004,user4@example.com,BSc Computer Science,Faculty of Science,Computer Science,SLU/CSC/2018/004,2022,First Class Honours,2018-09-15T00:00:00.000Z,2022-07-30T00:00:00.000Z
+David James Wilson,+2348012340005,user5@example.com,BSc Computer Science,Faculty of Science,Computer Science,SLU/CSC/2018/005,2022,First Class Honours,2018-09-15T00:00:00.000Z,2022-07-30T00:00:00.000Z
+Sarah Lynn Taylor,+2348012340006,user6@example.com,BSc Computer Science,Faculty of Science,Computer Science,SLU/CSC/2018/006,2022,First Class Honours,2018-09-15T00:00:00.000Z,2022-07-30T00:00:00.000Z
+Daniel Thomas Moore,+2348012340007,user7@example.com,BSc Computer Science,Faculty of Science,Computer Science,SLU/CSC/2018/007,2022,First Class Honours,2018-09-15T00:00:00.000Z,2022-07-30T00:00:00.000Z
+Olivia Grace Anderson,+2348012340008,user8@example.com,BSc Computer Science,Faculty of Science,Computer Science,SLU/CSC/2018/008,2022,First Class Honours,2018-09-15T00:00:00.000Z,2022-07-30T00:00:00.000Z
+Matthew Ryan Thomas,+2348012340009,user9@example.com,BSc Computer Science,Faculty of Science,Computer Science,SLU/CSC/2018/009,2022,First Class Honours,2018-09-15T00:00:00.000Z,2022-07-30T00:00:00.000Z
+Sophia Elizabeth Martin,+2348012340010,user10@example.com,BSc Computer Science,Faculty of Science,Computer Science,SLU/CSC/2018/010,2022,First Class Honours,2018-09-15T00:00:00.000Z,2022-07-30T00:00:00.000Z
+
